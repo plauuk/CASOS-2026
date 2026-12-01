@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5efe5">
+  <title>Pengumuman Seleksi Calon OSIS | OSIS SMKS GAMA TANGERANG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <div class="brand">
+      <!-- GANTI LOGO: simpan logo kamu di assets/logo.png, lalu ubah div logo-placeholder menjadi img -->
+      <img src="logo.png" alt="Logo OSIS SMKS GAMA" class="logo-placeholder">
+      <div>
+        <strong>OSIS SMKS GAMA TANGERANG</strong>
+        <span>PENGUMUMAN SELEKSI · 2026/2027</span>
+      </div>
+    </div>
+    <div class="header-tag">CALON OSIS</div>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> PENGUMUMAN RESMI</p>
+      <h1>CALON<br><em>OSIS</em></h1>
+      <p class="intro-copy">Satu langkah menuju kesempatan untuk belajar, bertumbuh, dan berkontribusi bersama OSIS SMKS GAMA TANGERANG.</p>
+      <div class="intro-divider"><span></span><b>2026 — 2027</b><span></span></div>
+
+      <!-- FOTO BACKGROUND:
+           Ganti file assets/background-sekolah.jpg dengan foto sekolah milikmu.
+           Jangan ubah class="school-photo" agar posisi dan ukuran foto tetap rapi. -->
+      <div class="school-photo">
+        <div class="photo-overlay">
+          <span class="photo-label">LINGKUNGAN SEKOLAH</span>
+          <strong>Tempat kita bertumbuh.</strong>
+        </div>
+      </div>
+      <p class="photo-credit">Serah terima jabatan OSIS 2025/2026</p>
+    </section>
+
+    <section class="content-card">
+      <div id="formScreen" class="screen active">
+        <div class="card-kicker">HASIL SELEKSI</div>
+        <h2>Cek namamu</h2>
+        <p class="card-description">Masukkan nama, kelas, dan kode akses pribadi untuk melihat hasil seleksi.</p>
+
+        <form id="lookupForm" novalidate>
+          <label for="fullName">Nama lengkap</label>
+          <div class="input-wrap">
+            <span class="input-icon">✦</span>
+            <input id="fullName" name="fullName" type="text" placeholder="Nama lengkap kamu" autocomplete="name">
+          </div>
+
+          <label for="className">Kelas</label>
+          <div class="input-wrap">
+            <span class="input-icon">⌂</span>
+            <input id="className" name="className" type="text" placeholder="Contoh: XAKL">
+          </div>
+
+          <label for="accessCode">Kode akses pribadi</label>
+          <div class="input-wrap">
+            <span class="input-icon">#</span>
+            <input id="accessCode" name="accessCode" type="text" inputmode="numeric"
+              placeholder="Masukkan 5 digit kode akses" maxlength="5" autocomplete="off">
+          </div>
+
+          <p id="errorMessage" class="error-message" role="alert"></p>
+          <button class="primary-button" type="submit">
+            <span>Kirim</span><span class="button-arrow">↗</span>
+          </button>
+        </form>
+        <p class="privacy-note"><span>✧</span> Pastikan nama, kelas, dan kode akses sudah benar.</p>
+      </div>
+
+      <div id="loadingScreen" class="screen loading-screen" aria-live="polite">
+        <div class="loader-ring"><span id="countdown">5</span></div>
+        <p class="card-kicker">SEDANG MEMERIKSA</p>
+        <h2>Mohon tunggu...</h2>
+        <p class="card-description">Kami sedang menyiapkan hasil seleksimu.</p>
+        <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        <p class="loading-caption">Hasil akan ditampilkan dalam <strong id="countdownText">5</strong> detik</p>
+      </div>
+
+      <div id="acceptedScreen" class="screen result-screen accepted">
+        <div class="result-symbol">✓</div>
+        <p class="card-kicker">HASIL SELEKSI CALON OSIS</p>
+        <h2>Selamat!</h2>
+        <div class="status-panel">Kamu dinyatakan <strong>LOLOS</strong> seleksi Calon OSIS periode 2026/2027.</div>
+        <p class="result-copy">Selamat bergabung! Tunjukkan semangat, tanggung jawab, dan komitmen untuk menjadi bagian dari OSIS SMKS GAMA TANGERANG.</p>
+        <a class="group-button" id="acceptedGroupLink" href="#" target="_blank" rel="noopener">
+          <span class="wa-icon">↗</span> Join Grup Resmi
+        </a>
+        <button class="text-button" type="button" data-back>← Kembali</button>
+      </div>
+
+      <div id="rejectedScreen" class="screen result-screen rejected">
+        <div class="result-symbol">×</div>
+        <p class="card-kicker">HASIL SELEKSI CALON OSIS</p>
+        <h2>Terima kasih.</h2>
+        <div class="status-panel">Mohon maaf, kamu belum dinyatakan <strong>LOLOS</strong> seleksi Calon OSIS periode 2026/2027.</div>
+        <p class="result-copy">Terima kasih atas usaha dan partisipasimu. Jangan berkecil hati, tetap semangat untuk belajar dan berkontribusi di sekolah.</p>
+        <button class="text-button" type="button" data-back>← Kembali</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 OSIS SMKS GAMA TANGERANG <span>·</span> Calon OSIS Periode 2026/2027</footer>
+  <script src="script.js"></script>
+</body>
+</html>
